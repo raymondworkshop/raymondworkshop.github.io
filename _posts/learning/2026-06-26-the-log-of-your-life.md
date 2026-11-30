@@ -12,6 +12,106 @@ abstract: "personal reflection journal"
 
 > 不要只记录事实，要记录那些让你感到“不舒服”的瞬间; 要记录 自己自己的决定瞬间  
 
+#### 2026-11-30  
+* TODO  
+    + 把注意力转回 **只要付出就一定有反馈的事上**    
+
+    + 值得留恋的东西 是 **爱**    
+
+    + **工作**     
+
+    + **shadow with english**    
+
+    +  **增肌 + 美容**  
+        - 增肌且体脂率偏低  
+            - 每周增加 0.3kg，额外增加300kcal  
+            - 每天多吃 **一把坚果 + 一盒全脂牛奶 + 2个鸡蛋**，
+              或者 训练后 多喝 一杯蛋白粉+一根香蕉 
+            -  每周 2-3次 力量训练， 每次30-45分钟  
+            - 深蹲， 死虫式， 哑铃划船  
+
+        - 3-4周 理一次  
+            - 两鬓做极短的渐变  
+            - 顶部保留3-4cm长度， 剪出层次和纹理打薄  
+
+* DONE  
+    - meet with ruiling  
+        + OK  
+        + 我感觉她心肠好  
+
+    - meet with mandy 
+        + NOT so good, 我感到她有些敌意， 可能我说自己太多了  
+        + 我本来是想 去关心她， 结果 变成 她认为我想让她关心我   
+
+    - man untied football  
+        + lose So badly  
+
+    - meet with Kristy  
+        + OK, and should know more about her  
+        + 感觉她性格开朗大方  
+
+* SELF  
+    - **想解决自己的问题， 最好的办法是去帮别人解决同一个问题** 
+        - solve problems through service  
+        - how can I help ?  
+
+        - 工作上你卡在一道题里， 就去帮一个同类处境的人 解同一道题，不是泛泛做好事  
+        - **去帮一个同类问题的人， 你才会进入观察者位置**， 反而把对自己的洞察带回来  
+        - 帮别人时你更客观， 反而更会帮自己  
+        - 客观距离 - **当事人太近，观察者才学得进**。  
+        风险是把它用成逃避： 去帮别人，却不回头看自己那道题 
+
+    - 个人的重要经验 需要 **时间积累**和**有意识的争取**才能获得  
+        - 有些经验你如果没有就是没有，和本人读了多少书，是否够聪明一点关系都没有  
+        - 世界不是由概念组成的， 是**由力量组成的**， 是**由利益博弈组成的**， 是**现实条件限制组成的**  
+
+    - **提供价值给对方**    
+        - 多做一些让人看见  
+        - “**我们**” 要 ...  
+        - 把心力放在仍然 **爱你， 支持你的人身上**    
+
+    - learning from the best is the best way to learn  
+        + think about why you like something  
+            - try to **rationalise why something feels great**.
+            **analyse and understand patterns**, don't rely purely on your intuition.
+            **think about why the director made the choices** they did  
+
+        + **practice your craft**. create things.
+            - seek feedback from others.
+            **good critique from the right person can accelerate this process** more than trial and error alone  
+
+
+    - 积极主动找朋友  
+        + 热情接待他们， 并考虑他人感受  
+            + 交朋友**要真心真意**，不然交了 虚伪的人 没意思  
+            + **要互相谅解**， 不能记仇： 如果不能谅解你的人，也是不能做朋友的  
+            + 结交有学识的人，能够在学业或事业上帮你一把  
+
+        + **将“交易” 转位 “关系”**    
+            + 透过 **提供洞察**， **协助对方解决痛点**， **展现真诚的利他精神**， 
+            建立超越一般买卖关系的信任  
+            + 决策权交给感性， 当理性无法分出胜负的关键时刻  
+
+        + **being valuable and useful** is all you ever need to do to sell things  
+            + help people out.  Send interesting posts. 
+             Write birthday cards. Record videos sharing your ideas for growing their business. Introduce people who would benefit from knowing each other then getting out of the way, expecting nothing in return. 
+
+    - mentor is like a friendship  
+        + You should have somebody who **loves you and cares about you as your mentor**    
+
+        + They take time to evolve and become a thing.
+        And the reason is because of **trust and vulnerability**     
+
+        + You **develop trust**, you’re **vulnerable** with them, you **open up to them**, and you discover that you become friends  
+            - they are much more experienced than me who had wisdom that I did’t have
+            when I would call them, they would take my calls. When I would ask them questions, they would always take the time to give me answers  
+
+            -  both people are **showing up to give** and both people are showing up to learn  
+
+            - you cultivate a relationship and if that person is always there for you 
+            and **wants to see you thrive and succeed and believe in you**, then perhaps they will become your mentor, like making a friend 
+ 
+
 #### 2026-11-23  
 * TODO  
     + **工作**    
