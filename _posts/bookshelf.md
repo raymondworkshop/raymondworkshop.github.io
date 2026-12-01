@@ -28,9 +28,10 @@ date: 2012-03-19
 - [善用悲觀的力量] by William B. Irvine (8/10)  
 - [沈思錄]  
 
+- [回到自己的內心，每天讀點斯多噶]  
 - [The Daily Stoic] by Ryan Holiday   
-- [回到自己的內心，每天讀點斯多噶] 
-- [The Diary of a CEO] by Steven Bartlett (9/10)
+- [The Diary of a CEO] by Steven Bartlett (9/10)  
+- [The richest man in Babylon] 
 - **[The Almanack of Naval Ravikant]** by Eric Jorgenson (9/10)  
 
 
@@ -39,13 +40,10 @@ date: 2012-03-19
 - [給未來的讀者] by 李惠貞  
 
 - [Your Money or Your Life] by vicki Robin  
-
 - [Don't sweat the small stuff in love]  
-
 
 - [The Lean Startup] by Eric Ries  
 - [Mastery] by Robert Greene  
-
 
 - [Turning Your Business into an Enduring Great Company] by Jim Collins  
 - [Think and Grow Rich] by Napoleon Hill  
@@ -65,8 +63,7 @@ date: 2012-03-19
 - [HBR Guide to Making Better Decisions]
 - [Purpose & Profit] by Dan Koe
 - [拆掉思維裡的牆] by 古典
-- [Designing Your Life: How to Build a Well-Lived, Joyful Life] by Burnett, Bill/ Evans, Dave
-
+- [Designing Your Life: How to Build a Well-Lived, Joyful Life] by Burnett, Bill/ Evans, Dave  
 
 - [張忠謀自傳]
 - [Understanding Movies](https://book.douban.com/subject/35459568/) by Louis Giannetti
