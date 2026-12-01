@@ -6,14 +6,16 @@
   <ul>
   {% for post in posts %}
   {% if post.title not in excluded_titles %}
-  <article class="post post-item">
+  <li class="post-item">
     <h2 class="post-title">
-      {% if post.date %}
-      <time class="date" datetime="{{ post.date }}">{{ post.date }}</time>
-      {% endif %}
-      <a href="{{ post.url or ('/' ~ post.path ~ '/' ~ post.stem) }}">{{ post.title }}</a>
+      <a href="{{ post.url or ('/' ~ post.path ~ '/' ~ post.stem) }}">
+        {% if post.date %}
+        <time class="date" datetime="{{ post.date }}">{{ post.date }}</time>
+        {% endif %}
+        <span>{{ post.title }}</span>
+      </a>
     </h2>
-  </article>
+  </li>
   {% endif %}
   {% endfor %}
   </ul>
