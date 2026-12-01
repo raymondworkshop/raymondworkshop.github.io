@@ -28,15 +28,20 @@ date: 2012-03-19
 - [善用悲觀的力量] by William B. Irvine (8/10)  
 - [沈思錄]  
 
-- [20世纪的美国] by 资中筠  
-- [猫鱼] by 陈冲
-
-- [Your Money or Your Life] by vicki Robin  
 - [The Daily Stoic] by Ryan Holiday   
-- [Don't sweat the small stuff in love]  
-
+- [回到自己的內心，每天讀點斯多噶] 
 - [The Diary of a CEO] by Steven Bartlett (9/10)
 - **[The Almanack of Naval Ravikant]** by Eric Jorgenson (9/10)  
+
+
+- [20世纪的美国] by 资中筠  
+- [猫鱼] by 陈冲
+- [給未來的讀者] by 李惠貞  
+
+- [Your Money or Your Life] by vicki Robin  
+
+- [Don't sweat the small stuff in love]  
+
 
 - [The Lean Startup] by Eric Ries  
 - [Mastery] by Robert Greene  

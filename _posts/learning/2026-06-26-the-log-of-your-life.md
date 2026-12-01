@@ -48,7 +48,7 @@ abstract: "personal reflection journal"
 
     - meet with Kristy  
         + OK, and should know more about her  
-        + 感觉她性格开朗大方  
+        + 感觉她性格开朗大方,能表达到自己    
 
 * SELF  
     - **想解决自己的问题， 最好的办法是去帮别人解决同一个问题** 
