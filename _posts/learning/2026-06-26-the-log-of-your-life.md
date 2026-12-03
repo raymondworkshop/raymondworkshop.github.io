@@ -26,7 +26,7 @@ abstract: "personal reflection journal"
         - 增肌且体脂率偏低  
             - 每周增加 0.3kg，额外增加300kcal  
             - 每天多吃 **一把坚果 + 一盒全脂牛奶 + 2个鸡蛋**，
-              或者 训练后 多喝 一杯蛋白粉+一根香蕉 
+              或者 训练后 多喝 一杯蛋白粉+一根香蕉  
             -  每周 2-3次 力量训练， 每次30-45分钟  
             - 深蹲， 死虫式， 哑铃划船  
 
@@ -39,16 +39,18 @@ abstract: "personal reflection journal"
         + OK  
         + 我感觉她心肠好  
 
-    - meet with mandy 
+    - meet with Kristy  
+        + OK, and should know more about her  
+        + 感觉她性格开朗大方,能表达到自己     
+
+    - meet with mandy  
         + NOT so good, 我感到她有些敌意， 可能我说自己太多了  
         + 我本来是想 去关心她， 结果 变成 她认为我想让她关心我   
 
     - man untied football  
         + lose So badly  
 
-    - meet with Kristy  
-        + OK, and should know more about her  
-        + 感觉她性格开朗大方,能表达到自己    
+ 
 
 * SELF  
     - **想解决自己的问题， 最好的办法是去帮别人解决同一个问题** 
@@ -78,8 +80,7 @@ abstract: "personal reflection journal"
 
         + **practice your craft**. create things.
             - seek feedback from others.
-            **good critique from the right person can accelerate this process** more than trial and error alone  
-
+            **good critique from the right person can accelerate this process** more than trial and error alone    
 
     - 积极主动找朋友  
         + 热情接待他们， 并考虑他人感受  

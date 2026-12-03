@@ -9,12 +9,12 @@ date: 2012-03-19
 
 - [How to Live an Extraordinary Life] by Anthony Pompliano (8/10)
 - [When Love Meets Fear: Becoming Defense-less and Resource-full] by David Richo (8/10)
-- **[The psy of leadership]** by Sébastien Page (9/10)
-- [Awareness: The Key to Living in Balance] by Osho (7/10 note: ethical codes are useful for society, but not useful for individual)
-- **[Difficult Conversations: How to Discuss What Matters Most]** by Douglas Stone, Bruce Patton, Sheila Heen (8/10)
-- [Antifragile: Things That Gain From Disorder] by Nassim Nicholas Taleb (8/10)
-- [財富自由心理學] by 蔡宇哲, 郝旭烈 (8/10)
-- [做一個情緒自由的人](https://new-read.readmoo.com/mooreader/210269795000101) by 盧文建, 彭振桓 (6/10)
+- **[The psy of leadership]** by Sébastien Page (10/10)
+- [Awareness: The Key to Living in Balance] by Osho (7/10 note: ethical codes are useful for society, but not useful for individual)  
+- **[Difficult Conversations: How to Discuss What Matters Most]** by Douglas Stone, Bruce Patton, Sheila Heen (8/10)  
+- [Antifragile: Things That Gain From Disorder] by Nassim Nicholas Taleb (8/10)  
+- [財富自由心理學] by 蔡宇哲, 郝旭烈 (8/10)  
+- [做一個情緒自由的人](https://new-read.readmoo.com/mooreader/210269795000101) by 盧文建, 彭振桓 (6/10)  
 - [成為自由人](https://new-read.readmoo.com/mooreader/210444939000101) by 李惠貞 （9/10）
 - [活出你的本來面目] (8/10)  
 - [The Psychology of Money] by Morgan Housel (9/10)  
@@ -31,9 +31,8 @@ date: 2012-03-19
 - [回到自己的內心，每天讀點斯多噶]  
 - [The Daily Stoic] by Ryan Holiday   
 - [The Diary of a CEO] by Steven Bartlett (9/10)  
-- [The richest man in Babylon] 
+- [The richest man in Babylon]  
 - **[The Almanack of Naval Ravikant]** by Eric Jorgenson (9/10)  
-
 
 - [20世纪的美国] by 资中筠  
 - [猫鱼] by 陈冲
@@ -53,11 +52,11 @@ date: 2012-03-19
 - [The Product-Minded Engineer] by Drew Hoskins  
 - [The Alchemist] by Paulo Coelho    
 
-- [Love Yourself Like Your Life Depends On It]
-- [Don't Sweat the small stuff about love]
-- [HBR Guide to Bying a Small Business]
-- [讓愛自己變成好習慣]
-- [戀愛使用說明書]
+- [Love Yourself Like Your Life Depends On It]  
+- [Don't Sweat the small stuff about love]  
+- [HBR Guide to Bying a Small Business]  
+- [讓愛自己變成好習慣]  
+- [戀愛使用說明書]  
 
 - [Dealing with Difficult People]  
 - [HBR Guide to Making Better Decisions]
