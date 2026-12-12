@@ -10,7 +10,7 @@ Feel free to reach out via [bestraymond@icloud.com](mailto:bestraymond@icloud.co
 
 #### Selected Quotes  
 * "The good life is one inspired by love and guided by knowledge." — Bertrand Russell   
-* Holding your inner centre—love your life, and live it well.  
+* Deepen your life, and live it well.   
 
 #### Background  
 * Experience: Technical Officer at HSU; RA at CUHK, CityU, and HKBU; Tech Lead at HKCREO; Lead Software Engineer at Alcatel-Lucent (Nokia).  
