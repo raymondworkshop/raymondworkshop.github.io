@@ -31,7 +31,7 @@ abstract: "Understanding your emotions; And you can Control your life  ."
 
         - always the same conscious awareness experiencing what is going on inside  
           积极的情绪， 会不想 shift awareness from the beauty in your heart to the rational mind;
-          糟糕的情绪， change the inner experience by letting your thoughts distract you from what's happeining in the heart
+          糟糕的情绪， change the inner experience by letting your thoughts distract you from what's happening in the heart
 
         - to protect yourself from the disturbance, you closed your heart
 
@@ -191,8 +191,7 @@ abstract: "Understanding your emotions; And you can Control your life  ."
 
 - **label emotions** with a nunanced vocabulary
 
-- **express our feelings in accordance with cultural norms and social contexts** in a way that
-  **tries to inform and invites empathy form the listener**
+- **express our feelings in accordance with cultural norms and social contexts** in a way that **tries to inform and invites empathy form the listener**
 
 - **regulate emotions**, rather than let them regulate us, by finding practical strategies for dealing with what we and others feel
 
@@ -282,7 +281,7 @@ abstract: "Understanding your emotions; And you can Control your life  ."
     - 识别真正消耗能量的压力来源
         - The fundamental **insecurity** - most ppl need **failth in something**
             - religion, givt, academia
-            - Few are **comfortable with decentralized systems**
+            - Few are **comfortable with decentralized systems**  
 
         - _内心戏_ -> 叫停内心戏的关键在于**觉察**，一旦觉察在内心编故事，**赶快叫停止损**
 
@@ -366,7 +365,6 @@ abstract: "Understanding your emotions; And you can Control your life  ."
         - he effortlessly interprets events in such a way that **they don't lose their innate peace**  
 
 
-            
 #### **Hear and Mind balance**
 
 - Finding peace from mind
