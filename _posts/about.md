@@ -10,6 +10,7 @@ Feel free to reach out via [bestraymond@icloud.com](mailto:bestraymond@icloud.co
 
 #### Selected Quotes  
 * "The good life is one inspired by love and guided by knowledge." — Bertrand Russell  
+* The state of your heart shapes the world you experience.  
 
 #### Background  
 * Experience: Technical Officer at HSU; RA at CUHK, CityU, and HKBU; Tech Lead at HKCREO; Lead Software Engineer at Alcatel-Lucent (Nokia).

@@ -12,7 +12,181 @@ abstract: "personal reflection journal"
 
 > 不要只记录事实，要记录那些让你感到“不舒服”的瞬间; 要记录 自己自己的决定瞬间  
 
-#### 226-12-07  
+#### 2026-12-14  
+* TODO  
+    - 多赚钱  
+        + 找工作  
+        + follow the money  
+
+    + **shadow with english**    
+
+    +  **增肌 + 美容**  
+        - 增肌且体脂率偏低  
+            - 每周增加 0.3kg，额外增加300kcal  
+            - 每天多吃 **一把坚果 + 一盒全脂牛奶 + 2个鸡蛋**，
+              或者 训练后 多喝 一杯蛋白粉+一根香蕉  
+            -  每周 2-3次 力量训练， 每次30-45分钟  
+            - 深蹲， 死虫式， 哑铃划船  
+
+    - **pour all your energy into building yourself**    
+        + Want a better life. Improve yourself   
+        + Your days become more grounded and your state keeps improving  
+        +  take responsibility for yourself with clear boundaries  
+
+    - 自己要主动 释放 善意和微笑  
+        + 闲聊模式， 是 **情绪/连接驱动**  
+
+    - 让别人感受到爱， 就是**给确定性与在场感**， 关键在于带着稳定和边界去靠近  
+        + 能感受到的，往往是被看见、被重视、被允许的具体体验 
+        + **回应情绪**而非仅仅回应事实  
+        + **分享你的真实感受与细节**：具体地说出你欣赏对方什么 
+        + 问“**你需要我怎么帮你**”，而不是直接替他做决定  
+        + 个人表达爱的方式，往往就是他最渴望被爱的方式  
+
+    - deepen your life  
+        + It’s about whether in this life, you’ve **truly stood with yourself**;
+        Have you ever stopped to **feel the you of this moment**, not rushing to change anything.
+        **Just first seeing where you are now** and then allowing it to be there  
+
+        + Eat what you want to eat, see who you want to see, look at the scenery you love.
+        if you're well off, live yoru days well; if you're ordinary, keep your heart in a good place. You don’t need to wait for the perfect day, you can start right now, **accept who you are now including your incompleteness**  
+
+
+* SELF  
+    - they receive from you that **steady feeling of being accepted**  
+        + whether a child grows up excellent, whether they can be happy,The key is whether in their most chaotic, most broken moments, you can be **a good enough container**, holding them steadily and never leaving  
+        + be a container for your child to **hold their emotions steadily**    
+            - when your child breaks down, you don’t interrupt, you don’t criticize, you don’t rush to correct. You simply stay with them steady, letting them feel that everything they’re feeling now can be understood and accepted
+
+    - 真诚不是真实， 是**有分寸的真实**  
+        + **用呼吸和微动作**稳住神态真实  
+        + 脸部与肢体复位 
+            - 脸部复位： **舌尖轻抵上颚**， 上下牙分开一点；  表情瞬间从“紧绷” 变成 “平和/专注” 
+            - 把注意力放到 **两眉**之间， 让紧缩的肌肉松下来，眼睛自然柔和  
+            -  轻呼吸，身体微微前倾  
+        + 从“当事人” 退半步成 “观察者”  
+            - 把情绪“我好难受” 变成 “**我在观察一个现象**”  
+        + **事后 给情绪 “泄压”**    
+            - 复盘一下：“刚才那一刻让我不舒服的，到底是对方说话的方式，还是触碰到了我的哪条底线？” 
+            - 真正让你脸不红心不跳的，不是演技，而是心里有底、不在意他的评价  
+
+
+    - **自己要主动 释放 善意和微笑**    
+        + 开放，善意的人， 你就是 连接模式  
+            - 你启动分析模式（观察，不表态）， 是一种健康的自我保护  
+
+        + 闲聊模式， 是 **情绪/连接驱动**， 是找一个共同谈资来拉近距离，**抒发情绪**  
+            - 用“调查再表态”的逻辑， 会错位  
+            - 在用“分析模式” 应对 “连接模式”  
+
+        - 回应重心从 ”评价这件事“ 转移到 ”**表达好奇**“ 和 ”**回应对方感受**“上  
+            - 完全没 听过这件事  
+                - ”**还真没留意到**， 大概怎么回事？”   
+                - 可以**直接表达人的本能反应**， 比如 “听起来挺吓人的”  
+            -  不确定对方的意图  
+                - 把球轻轻推回去， 让对方先暴露更多信息  
+                - **用开放式问题探意图**： “**你身边也有朋友吗**？ 平时大家都是怎么相处的？”  
+            - 共情事件本身的冲击力  
+                -  “现在有些新闻确实很意外”  
+                - 把话题拉回对方身上  
+
+    - **what can I do for myself**, this is inner stability  
+        -  true strong people **walk back toward themselves**, 
+        They hold only limited expectations of their partner, if met, it’s a bonus, If not, that’s alright too. 
+        - want a better life, improve yourself; want happiness, learn to please yourself  
+        -  **pour all your energy into building yourself**,
+        **Your days become more grounded and your state keeps improving**.
+         you’ve become someone who can **take responsibility for yourself with clear boundaries**. 
+            Stop fighting the world, return to your own centre. 
+
+    - Just **love yourself well**, become **more stable**, more **powerful**, when **they see their ideal self in you**, you'll have complete attracton for them  
+        - **how you treat yourself** is how well others treat you. the strength isn't about your wealth, value or status, it's about **your core**, **your spirit**.
+            + if you can **treat yourself as the most important person** in your life.
+            **Respecting your own feelings and needs**, not suppressing yourself,
+            **asking for what you want without shame**, not putting yourself down,
+            **being clear about who you are**, then they will know you have standards,
+            you cannot be treated carelessly, they'll naturally respect you  
+
+        - a mindset of giving  
+            - this giving isn't about how many resources or help you provide to make any relationship work. If you're only focused on external value, you're back in the trap of 
+            people pleasing and not respecting yourself, because there's always someone better  
+            - what is true giving is **seeing**.
+            you can see the other person's **vulnerability and fear**.
+            **genuinely understand and support them** and **hold them steady when they're tired and lonely**. the more you have this ability, the more they can't leave you.  
+            - you **must love yourself enough**, you must see yourself.
+            keep filling yourself up until your inside is **full and complete**.
+            A person who's empty inside gives weak love because we can only love others with the energy and love. **Loving** is always the foundation of every relationship.  
+
+    - what's true love?  
+        + I like you because there is a generative light in you that draws me in,This feeling of being moved and appreciated **first nurses myself**,Seeing you thinking of you my mood lifts, this sensation is very precious.  
+            - My liking is my own emotional flow and life experience, It has value in itself, it does not need the result of you liking me back to prove anything.  
+
+        + 变成一个更好的人  
+            - The very process of liking someone is itself **a journey of self discovery and growth**,Because I like you, I **may discover new aesthetic preferences in myself**,Because I want to be near you, I **may actively grow**, not to please you, But **as authentic inner development through this feeling**. I **understand more deeply** what respect boundaries, and giving without expecting return truly mean  
+            - Entanglement and obsession drain your most precious time and energy.  
+            - Do not fixate only on the outcome of being together  
+
+        + I **enjoy the feeling of liking you** and I respect all your choices. at the same time **I focus more on my own growth**, this way **you become confident at ease and radiant and that naturally attracts the right person**.  
+             - No matter how much you like someone, **do not put your whole life into it**.
+             you are first yourself then the person who likes them.  
+             - you keep your independece, I keep my wholeness.
+             we come close to each other, only because of **genuine responance**,
+             Not because of loneliness or the need to fill a void,
+             this kind of relationship is clean light and thus has the generative possibility of becoming deep  
+
+    - 合作伙伴： **态度温和， 立场透明**    
+        + 约定“允许说真话”机制： 有不同意见可以直接摆在桌上，针对事而不针对人  
+
+        + 区分 ”原则分歧“ 和 ”风格差异“  
+            - 涉及 **价值观， 利益分配， 核心方向， 底线原则**，必须尽早说清楚  
+            - 做事习惯不同， 细节偏好不同， 完全可以包容，配合  
+
+        + 把 ”我不认同“ 变成 ”**我看到的变量**“  
+            - 不需要说 ”你这个想法不行“， 而是 直接摆出你的判断依据：
+             比如： ”这个方向我理解它的优势， **但我有点担心**X和Y 这两个点，**我们怎么评估这个风险**？“  
+
+    - 让别人感受到爱， 关键在于 **带着稳定和边界去靠近**  
+        + **给确定性与在场感**， 而不是迎合  
+            - 别人能感受到爱， 通常是 因为 **感到 被看见， 被重视， 有回应**；
+            比如 **记住对方在意的细节**， **在对方需要时给出清晰的陪伴或支持**，
+            或 认真听完而不急着给建议  
+
+        + **多问一个开放问题**， 少给一个直接建议  
+            - 允许对方在困惑和试错里多待一会   
+
+        + **先确认并看见对方的意图**， 再就事论事地指出问题或要求对方承担责任  
+            - **让对方感受到你和她是站在同一边共同面对问题**， 而不是站在裁判席上审视她  
+
+        + 把“我必须确保结果发生” 转化为 ‘**我清晰地表达我的承诺与边界**，允许对方拥有她自己的节奏和选择“  
+
+        + **当你不再用”表现和结果“来苛责自己**，**不再害怕”自己不够好“时**， 才能做到不卑不亢，从容有力量  
+
+        + 区分“感受到对方的情绪” 和 “替对方情绪负责”  
+
+        + 把“共情” 誤認 成 “失控”  
+            - 把“情緒受影響” 等同於 “失去了自我”  
+            - **把“自主權” 放在行動选择上**， 而不是 情緒上  
+        + “人皆有私利”
+            - 別用來做“濾鏡”： 只要不觸碰核心底線，允許別人有自私和笨拙  
+            - 用來做“防線”： 保持清醒，不被道德綁架或情緒操控  
+
+        + 在任何关系里， 都可以用 “身体是否紧绷” 来判断  
+            - 如果觉得 自在，放松， 就放下防备和滤镜，安心去感受连接，给出善意  
+            - 如果觉得不适，说明边界被触碰 - 温柔坚定后退半步，把话题收住  
+
+* DONE  
+    - 每次和姐通话 都以不愉快收场  
+        + 姐突然让我转她钱的事  
+        + 都想以對方按照自己的想法來； 觀念和環境不同  
+        + 姐也想把放在我這裡的錢還給她，可能對我不太信任了  
+        + 覺察到了自己的control, 覺察到了 自己過於看重intention, 而不是結果  
+
+    - meet with Arielle @ 中环 Rizzy Cafe & Bar
+        + 感覺她有些土氣， 她可能感覺我事業一般  
+        + 她感覺 我一直問她問題  
+        + 没感受到爱  
+
+#### 2026-12-07  
 * TODO  
     + **工作**     
 
@@ -117,8 +291,8 @@ abstract: "personal reflection journal"
     - meet with Wujianyong  
         + He's nice, 不自卑  
 
-    - hiking  
-        + good, 尤其是 有信基督教的puipui  
+    - hiking  @ 西湾亭  
+        + good, 尤其是 有信基督教的puipui, 她有做我功课    
         + 有些怕 受害者 情节的  
 
 
