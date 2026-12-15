@@ -15,7 +15,7 @@ abstract: "personal reflection journal"
 #### 2026-12-14  
 * TODO  
     - 多赚钱  
-        + 找工作  
+        + 工作  
         + follow the money  
 
     + **shadow with english**    

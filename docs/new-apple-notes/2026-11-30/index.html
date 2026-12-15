@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$']]
+            },
+            svg: {
+                fontCache: 'global'
+            }
+        };
+    </script>
+    <script type="text/javascript" id="MathJax-script" async
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <title>2026-11-30 — bestraymond</title>
+    <link rel="stylesheet" href="/static/style.css?v=cb9990bc">
+    <link rel="stylesheet" href="/static/pygments.css?v=cb9990bc">
+</head>
+
+<body>
+    <div class="shell">
+        <header class="site-header">
+            <nav class="site-nav" aria-label="Primary">
+                <a class="brand" href="/index.html">bestraymond</a>
+                <ul class="nav-links">
+                    <li><a href="/index.html" data-nav="blog">Blog</a></li>
+                    <li><a href="/slides.html" data-nav="slides">Slides</a></li>
+                    <!--
+                    <li><a href="/memex.html" data-nav="memex">Memex</a></li>
+                    
+                    <li><a href="/coaching.html">Coaching</a></li>
+                    <li><a href="/links.html">Links</a></li>
+                    <li><a href="/bookshelf.html">Bookshelf</a></li>
+                    -->
+                    <li><a href="/about.html" data-nav="about">About</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="content">
+            
+
+
+
+
+
+
+
+<article class="post memex-page">
+    
+    <nav class="reading-nav" data-section="new-apple-notes" aria-label="Section">
+        <a href="/new-apple-notes/">← New Apple Notes</a>
+    </nav>
+    
+    
+    <header class="post-header">
+        <h1>2026-11-30</h1>
+        
+        <div class="post-meta-row">
+            <time class="post-meta" datetime="2026-11-30">2026-11-30</time>
+        </div>
+        
+    </header>
+
+    <div class="post-body"><p>握住自己的自主权；
+再用同理心去看见对方的处境， 化解身上的“硬”；
+在自己自愿的范围内，给出一份不求回报的善意</p>
+<p>把“自主权” 放在行动上，而不是情绪上
+    - 允许内心有波动，但把自主权落实在行动选择上</p>
+<p>在任何关系里， 都可以用 “身体是否紧绷” 来判断
+    - 如果觉得 自在，放松， 就放下防备和滤镜，安心去感受连接，给出善意
+    -  如果觉得不适，说明边界被触碰 - 温柔坚定后退半步，把话题收住</p>
+<p>人皆有私利
+    - 用来做“防线” (protect yourself)： 保持清醒，不被道德绑架或情绪操控
+    - 别用来做“滤镜” (judge everyone)： 只要不触碰核心底线，允许别人有点儿自私和笨拙</p>
+<p>把 “共情” 误认 成 “失控” 
+    - 把 “情绪受影响” 等同于 “失去了自主权”
+    - 害怕付出 变成 单向消耗</p>
+<p>让别人感受到爱， 关键在于 带着稳定和边界去靠近
+    - 给确定性与在场感， 而不是 迎合
+          +   别人能感受到爱， 通常是 因为 感到 被看见， 被重视， 有回应
+                 比如 记住对方在意的细节， 在对方需要时给出清晰的陪伴或支持， 
+                或者 认真听完而不急着给建议</p>
+<pre><code> -  区分 “感受到对方的情绪” 和 “替对方情绪负责”
+
+ -  用 坦诚的表达代替 防备
+      +     用平和的话把自己的状态说出来，反而会让关系更真实
+
+ -  爱是 “我愿意给”， 不是 “我被迫给”
+</code></pre></div>
+    
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+</article>
+
+
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2026 FF Workshop</p>
+        </footer>
+    </div>
+    <script>
+        (function () {
+            var path = (location.pathname || "/").replace(/\/+$/, "") || "/";
+            var key = "blog";
+            if (path === "/about" || path === "/about.html") key = "about";
+            else if (path === "/slides" || path === "/slides.html") key = "slides";
+            else if (path === "/memex" || path === "/memex.html" || path.indexOf("/memex/") === 0) key = "memex";
+            else if (path === "/" || path === "/index" || path === "/index.html" || /^\/page\/\d+$/.test(path)) key = "blog";
+            else key = "";
+
+            if (key) {
+                var active = document.querySelector('.nav-links a[data-nav="' + key + '"]');
+                if (active) active.setAttribute("aria-current", "page");
+            }
+
+            if (path === "/" || path === "/index" || path === "/index.html" || /^\/page\/\d+$/.test(path)) {
+                sessionStorage.setItem("navTrail", "blog");
+            } else if (
+                path === "/about" || path === "/about.html" ||
+                path === "/memex" || path === "/memex.html" ||
+                path.indexOf("/memex/") === 0
+            ) {
+                sessionStorage.setItem("navTrail", "memex");
+            }
+
+            var dualArticle = document.querySelector('[data-memex-context="dual"]');
+            if (!dualArticle) return;
+
+            var trail = sessionStorage.getItem("navTrail");
+            if (!trail && document.referrer) {
+                try {
+                    var refPath = new URL(document.referrer, location.href).pathname.replace(/\/+$/, "") || "/";
+                    if (
+                        refPath === "/about" || refPath === "/about.html" ||
+                        refPath === "/memex" || refPath === "/memex.html" ||
+                        refPath.indexOf("/memex/") === 0
+                    ) {
+                        trail = "memex";
+                    } else {
+                        trail = "blog";
+                    }
+                } catch (e) {
+                    trail = "blog";
+                }
+            }
+            trail = trail || "blog";
+
+            if (trail === "memex") {
+                dualArticle.classList.add("memex-page");
+                var chrome = dualArticle.querySelector(".memex-chrome");
+                if (chrome) chrome.hidden = false;
+            }
+        })();
+    </script>
+</body>
+
+</html>
