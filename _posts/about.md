@@ -2,7 +2,7 @@
 title: About
 ---
 
-I am Raymond Zhao Wenlong, a product-minded engineer based in Hong Kong. I also serve as Director at Bean.  
+I am Raymond Zhao Wenlong, an engineer and scientist based in Hong Kong. I also serve as Director at Bean.  
 
 Outside of technology, investing, and reading, I have a deep appreciation for philosophy,  sociology, history，wildlife,  cinema, psychology, and colors.  
 
