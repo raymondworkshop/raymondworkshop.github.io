@@ -12,6 +12,202 @@ abstract: "personal reflection journal"
 
 > 不要只记录事实，要记录那些让你感到“不舒服”的瞬间; 要记录 自己自己的决定瞬间  
 
+#### 2026-12-22  
+* TODO  
+
+    - 如果让别人感受到善意   
+        + 沟通中的的“看见”  与 ”微笑肯定“  
+            - **用“镜子”**，点出对方身上具体闪光点 
+                +  夸具体细节： ”你刚才记性真好“， ”你选的地方真不错’  
+                + 表达对对方付出的感谢：  哪怕很小的， 多说一句具体的”谢谢“  
+
+            - 身体语言的”温和与松弛“  
+                + 眼神接触与轻微点头  
+                + 放松的微笑  
+            
+
+    - **把自己的感受和需求放第一顺位**      
+        + 搞懂自己的真实需求，想要什么，想从对方那里得到什么，想拿什么交换，付出什么代价   
+        + 决定去留的关键不在于看透对方的动机， 而在于**你是否愿意接受当下的相处模式与现实结果**   
+        + What matters most between people isn’t just what affection exists in the heart, It’s how that **affection ultimately lands in daily life**   
+
+    - Just **love yourself well**, **become more stable, more powerful**     
+        + **when they see their ideal self in you**, you'll have complete attraction for them  
+        + whether someone respects you depends on **how you treat yourself**  
+            - **respect your own feelings and needs**, not suppressing yourself,
+            **asking for what you want without shame**, **not putting yourself down**,
+            **being clear about who you are, then they'll know you have standards  
+
+        + mindset of giving is **seeing**  
+            - you can see the other person's **vulnerability and fear**,
+             Genuinely understand and support them and hold them steady when they’re tired and lonely.
+             The more you have this ability, the more they can’t leave you.
+             But seeing others, there’s one prerequisite, you must **love yourself enough**, you must **see yourself**, **Keep filling yourself up until your inside is full and complete**.  
+
+            - a person who’s empty inside gives weak love because we can only love others with the energy and love. **Loving yourself** is always the foundation of every relationship.  
+            When you’re willing to take good care of yourself first, relationships begin to change   
+
+    - 在适当的时候站出来， **说出自己的利益和关切**     
+
+    - 自己过于在观察者角色，过于客观  
+        + **没有站好自己的立场， 偏好**  
+        + 害怕被 hate： 这是一个**高效的社交筛选**    
+        + **用“口味差异”** 代替 价值判断  
+            - “个人比较偏爱”  
+            -  “我对你们这块的规矩还不太熟，**不过按我平时的习惯**，**我更倾向于**……”  
+
+    - how do you know if there's love?  
+        + **can you say you're hurting without** being shut down?  
+        + **are you understood** or just obeyed?  
+        + **is he willing to understand why** instead of just correcting what you do?  
+        + love responds to your existence, goodwill responds to behavior  
+
+
+* SELF  
+    - **Assertiveness**    
+        + the tendency to stand up and speak out for one’s interests and concerns when appropriate  
+        + 在适当的时候站出来， **说出自己的利益和关切**    
+            + 适当的时候说出观点
+            + 愿意参与有建设性的交锋  
+            + 激烈冲突里站得住  
+
+        + American leaders are expected to be assertive because actively asserting one’s opinions signals **confidence, motivation, and conviction**    
+            + 有自己的观点  
+            + 自信: 为了能说真话， 先把日子过成我不怕丢工作的样子  
+            + 说清楚: 身体语言 +  语调   
+            + 不怕冲突 comfort with conflict: 如果你想对权威说真话，**要用对的方式**  ，不要用消极的方式  
+
+    - **先表达同理和理解**， 类似  “闺蜜”的陪伴与接纳  
+        + 很多时候对方倾诉， 是**想确认 “你站在我这边，你在意我的感受”**    
+        + 表达同理心，表达你可以感同身受， 即使**你完全没有get**, 让对方感到被理解和支持  
+
+        + 处理分歧的关键：  **理解 “为什么” 与 “背景成因”** 
+            - 面对分歧或价值观冲突时， 关键不只是 争对错 或看表面立场 (what);
+            而是 去探索和理解对方 为什么 会有这样的想法与立场， 结合成长背景与经历 (why)  
+            - 和而不同： 尊重并欣赏对方的特质，鼓励对方成为他们自己想成为的样子  
+        + 是否接得住对方情绪  
+        + intellectual 兼容  
+        + sexual 兼容  
+
+    - Love is **being seen**    
+        + you **see the behavior**, you see his **cold or quiet or angry**  
+        + you **see the intention** behind it,
+         Maybe the coldness is disappointment,
+         Maybe the anger means I want to matter,
+         **Here you start to know what he wants**  
+        +  **the need and the feeling behind the intention**,
+         Behind disappointment is the fear of being ignored,
+          Underneath the anger a quiet unease,
+          **When you care about that**, instead of rushing to fix him,
+            That’s when you reach him  
+
+        + **Safety comes from feelings being answered**, not judged not lectured;  
+        When you’re fragile, nobody laughs;
+         Your worst side, nobody rushes to fix it;
+         That’s when your body finally relaxes;
+         And relaxation is where closeness starts;
+          Being seen means your existence is confirmed,
+          You’re not used, you’re not remodeled, you’re allowed to exist;
+            That’s the line between goodwill and love
+
+        + seeing is expensive, put down the version in your head,
+        Most of the time, you’re not seeing him,
+        **You’re seeing the him you hoped for two**,
+         Hold complexity,  a real person has shadows, contradictions immaturity,
+         Goodwill walks around it, love faces it;
+         Seeing isn’t solving everything for him,
+         **It’s understanding how hard it is** and still letting him answer for himself,
+         Otherwise seeing turns into rescuing and rescuing turns into control.  
+
+        + love goes both way  
+            - **I understand who you are**; I know your wound, I know your fears, and I’ll stay with them  
+            - **love carries a person**, **love lets you be**  
+            -   goodwill solves problems; goodwill wants to change you  
+
+
+
+    - 别人说的话 最好都不要好信  
+
+
+    -  **用 “契约” 保护 “交情”**    
+        + 把“谈钱” 包装成 “**对彼此负责**”  
+            - “正因为咱们是熟人， 我**更希望把责任权利先理清楚**，**不想因为模糊不清伤了交情**"
+        + 用“市场基准”做锚点， 剥离个人情感  
+            - “这类服务在市场上的常规做法是...， **考虑咱们的交情**， 我们可以按... 来算“  
+        + 坦诚说出你的底线和期望， 能谈拢就一起干，谈不拢依然是好同学  
+
+    - 从”证明自己很厉害“ 转向 ”**解决问题**“  
+        + 商业思维的核心是 关注 ”**我能帮别人解决什么问题**“  
+            - 精英主义情结的核心是 关注 ”别人怎么看我“  
+        + 剥离”面子成本“： 真正的强者不在乎起手式够不够光鲜， 他们在乎的是 **真实需求，现金流和价值闭环**    
+            - 要扔掉的，只是那些阻碍你迈出第一步的**虚荣心，完美主义，以及对”谈钱/推销/草根试错“ 的羞耻感**  
+
+    - leverage 从 “利用别人” 转向 “**放大自身单位时间的价值产出**”  
+        + **杠杆 - 共赢放大**  
+            - 搭好台子， 定好规则， 提供核心方向或资源，让擅长执行的人，工具或资本加入进来；
+            每个人拿走自己应得的那一份，而你**因为承担了顶层设计，风险或关键连接，拿走系统发达后的超额收益**   
+            -   利用（剥削）： 信息不对称， 你赢我输， 对方付出了却没对等回报， 关系是一次性的   
+
+        + **杠杆是系统工具**， 完全没有道德负担  
+            - 人力杠杆： 分工与价值匹配 - 互相成就  
+            - 资本杠杆： 用钱生钱， 或者 融资业务 - 契约交换  
+            - 内容杠杆
+            - 技术杠杆  
+
+        + 在商业社会里， **能帮别人赚到钱**， **能给别人 提供清晰舞台的人**， 反而是最受尊重的  
+
+    - 把“做生意” 定义为 “**用专业和资源帮人解决问题**”  
+        + **只要你交付的价值对得起你的报价，甚至超出对方的预期**，你收的每一分钱都是光明正大、理直气壮的  
+        +  建立自己的商业底线：你可以明确告诉自己——“我不赚信息欺诈的钱，我只赚认知、执行力和资源整合的钱。”当你有了清晰的边界，原生家庭的道德包袱就困不住你了  
+        + 在资源有限的封闭环境里，大家习惯把商业看成**零和博弈**  
+
+        + 把权力欲 翻译成 “**价值感与影响力**”  
+            -  商业社会同样存在，这种尊重同样存在， 只是它的载体从“职务头衔”变成了专业不可替代性、资源整合能力，或者你创造出来的商业结果  
+
+        + 把赚钱看作“**市场对你能力与贡献的客观投票**”  
+            -  **赚得多，恰恰说明你帮别人解决了真问题**，你在社会协作里的权重够高  
+            -  **拆掉“清高/面子”对赚钱的隐形阻力**： 传统权力文化里常有一种潜台词——“谈钱俗气，有地位才体面”。
+            这种观念会让人在商业谈判、争取回报、甚至定价自己能力时容易手软或不好意思  
+
+        + **钱的可迁移性**
+            - 钱跟着你走，去哪里都能发挥作用。
+            它未必能买来所有尊重，但能买来医疗、体面、时间，以及在不想妥协时说“不”的能力。 
+
+    - 上下关系的本质： 不是对立， 而是 “**分工 + 风险分担**”  
+        + 上司买单的是 **结果与风险边界**； 你的任务是 **带选项，带判断，带预案去沟通**    
+        + 下属需要的是 **清晰的目标， 可行的边界和容错空间**；
+         如果他们总把选择题丢给你， 往往是因为怕做错受罚，或者不清楚“做到几分算过关”  
+
+    -  对上理顺：把“听从命令”升级为“**对齐目标与代价**”  
+        + 汇报时**先给结论， 再给选项与风险**    
+            - 多说“目前有A, B两个路径； 我倾向A,  主要风险是; 你看这个方向是否认可“ 
+            - 这样既体现你的判断力， 也逼出上司在关键点上的真实态度， 而不是一句空洞的”你看着办“  
+        + **主动定义 ”红线与升级机制“**    
+            -  **提前对齐**：哪些事我自己决定并推进， 哪些事一旦超出某个阈值（比如预算超支、时间延误超过几天、涉及跨部门冲突）就立刻拉通对齐  
+            - 界限清楚了，出偏差时就不容易变成“各说各话”或互相甩锅  
+        + 复盘时聚焦机制， 不纠缠情绪与留痕  
+            - 事情有起伏时，先看是信息延迟、资源不足还是目标没对齐，
+            **把焦点放在“下次怎么顺畅”**，而不是急着证明“当初我已经提醒过了”  
+
+    - 对下理顺： **关键节点与规则框架**由你定好（事前把目标、标准、红线讲透）  
+        + 立规矩：**不接收“裸选择题”**    
+            - 下属问“A 还是 B”时，温和但坚定地回问：“你觉得哪个更合适？你的理由是什么？如果按你的想法走，最可能踩的坑是什么？”  
+            - 下属会习惯先想清楚再开口，而不是把思考成本和决策责任全抛上来。  
+        + **明确授权范围与容错底线**    
+            - 告诉下属：在什么范围内你可以自己拍板、出了小偏差算试错成本；什么底线绝对不能碰。 
+            - 当下属知道“错了不会立刻被否定或扣帽子”，才敢真正承担决策责任。   
+        +  区分“事”的责任与“人”的成长  
+            - **关键节点你该兜底时依然要兜底**,（这是主管的职责），但事后要让下属复盘自己的判断链路,
+            而不是你一个人把所有窟窿都默默填平。 
+
+* DONE  
+    - meet with Joe  
+        + 他很專業保险代理， 说话 有铺垫  
+
+    - 和姐微信  
+        + 姐突然让我转她钱的事  
+        + 每次和姐微信 都有冲突 - 是我太push 对方， 来提意见  
+
 #### 2026-12-14  
 * TODO  
     - 多赚钱  
