@@ -4,7 +4,7 @@ title: About
 
 I am Raymond Zhao Wenlong, an engineer and scientist based in Hong Kong. I also serve as Director at Bean.  
 
-Outside of technology, investing, and reading, I have a deep appreciation for philosophy,  sociology, history，wildlife,  cinema, psychology, and colors.  
+Outside of reading, and technology, I have a deep appreciation for philosophy,  investing, sociology, history，wildlife,  cinema, psychology, and colors.  
 
 Feel free to reach out via [bestraymond@icloud.com](mailto:bestraymond@icloud.com).  
 
