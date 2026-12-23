@@ -10,7 +10,6 @@ Feel free to reach out via [bestraymond@icloud.com](mailto:bestraymond@icloud.co
 
 #### Selected Quotes  
 * "The good life is one inspired by love and guided by knowledge." — Bertrand Russell  
-* The state of your heart shapes the world you experience.  
 * Deepen your life, and live it well.  
 
 #### Background  
